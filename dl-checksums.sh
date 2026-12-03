@@ -1,43 +1,48 @@
 #!/usr/bin/env sh
 set -e
-DIR=~/Downloads
 APP=tilt
 GHUSER=tilt-dev
 MIRROR=https://github.com/${GHUSER}/${APP}/releases/download
 
+TMP=$(mktemp -d)
+trap 'rm -rf "$TMP"' EXIT
+
 dl() {
-    local ver=$1
-    local lchecksums=$2
-    local os=$3
-    local arch=$4
-    local archive_type=${5:-tar.gz}
-    local platform="${os}.${arch}"
-    local file="${APP}.${ver}.${platform}.${archive_type}"
-    local url="$MIRROR/v$ver/$file"
-    printf "    # %s\n" $url
-    printf "    %s: sha256:%s\n" $platform $(grep $file $lchecksums | awk '{print $1}')
+    ver=$1
+    lchecksums=$2
+    os=$3
+    arch=$4
+    archive_type=${5:-tar.gz}
+    platform="${os}.${arch}"
+    file="${APP}.${ver}.${platform}.${archive_type}"
+    url="${MIRROR}/v${ver}/${file}"
+    sum=$(awk -v f="$file" '$2 == f || $2 == "*" f {print $1}' "$lchecksums")
+    if ! printf '%s' "$sum" | grep -Eq '^[0-9a-f]{64}$'; then
+        echo "no valid sha256 for ${file} in ${MIRROR}/v${ver}/checksums.txt" >&2
+        exit 1
+    fi
+    printf "    # %s\n" "$url"
+    printf "    %s: sha256:%s\n" "$platform" "$sum"
 }
 
 dl_ver() {
-    local ver=$1
-    # https://github.com/tilt-dev/tilt/releases/download/v0.22.5/checksums.txt
+    ver=$1
     # https://github.com/tilt-dev/tilt/releases/download/v0.33.22/checksums.txt
-    local url="$MIRROR/v$ver/checksums.txt"
-    local lchecksums="$DIR/${APP}_${ver}_checksums.txt"
-    if [ ! -e $lchecksums ];
-    then
-        curl -sSLf -o $lchecksums $url
-    fi
+    url="${MIRROR}/v${ver}/checksums.txt"
+    lchecksums="${TMP}/${APP}_${ver}_checksums.txt"
+    curl -fsSL --proto '=https' --tlsv1.2 -o "$lchecksums" "$url"
 
-    printf "  # %s\n" $url
-    printf "  '%s':\n" $ver
+    printf "  # %s\n" "$url"
+    printf "  '%s':\n" "$ver"
 
-    dl $ver $lchecksums mac arm64
-    dl $ver $lchecksums mac x86_64
-    dl $ver $lchecksums linux arm
-    dl $ver $lchecksums linux arm64
-    dl $ver $lchecksums linux x86_64
-    dl $ver $lchecksums windows x86_64 zip
+    dl "$ver" "$lchecksums" mac arm64
+    dl "$ver" "$lchecksums" mac x86_64
+    dl "$ver" "$lchecksums" linux arm
+    dl "$ver" "$lchecksums" linux arm64
+    dl "$ver" "$lchecksums" linux x86_64
+    dl "$ver" "$lchecksums" windows x86_64 zip
 }
 
-dl_ver ${1:-0.34.2}
+for v in "${@:-0.37.9}"; do
+    dl_ver "$v"
+done

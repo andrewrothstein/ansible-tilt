@@ -1,6 +1,6 @@
 ---
 # defaults file for tilt
-tilt_ver: 0.34.2
+tilt_ver: 0.37.9
 tilt_mirror: https://github.com/tilt-dev/tilt/releases/download
 tilt_os_map:
   Linux: linux
@@ -446,3 +446,269 @@ tilt_checksums:
     linux.x86_64: sha256:83c55908947316e57f95da0f24c1da3c20c30412b2d52c99ab93ecba5c1d8777
     # https://github.com/tilt-dev/tilt/releases/download/v0.34.2/tilt.0.34.2.windows.x86_64.zip
     windows.x86_64: sha256:d5e1cfca50a3da56deb43f4eec15a5f94f710e00e7cd2f1d43538c2fb145b3c3
+  # https://github.com/tilt-dev/tilt/releases/download/v0.34.3/checksums.txt
+  '0.34.3':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.3/tilt.0.34.3.mac.arm64.tar.gz
+    mac.arm64: sha256:0472ea0020833594167f3fe457e057691c6b4161b5be627a89f5363ffce82fc7
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.3/tilt.0.34.3.mac.x86_64.tar.gz
+    mac.x86_64: sha256:f09790dbd66489a56cc318fad486d269382a68c3a43b18f0e24daab235973230
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.3/tilt.0.34.3.linux.arm.tar.gz
+    linux.arm: sha256:9e535c0c80cd3caca1e138c1cda97323923d8eef5f527e767fd7435fbc4e6f4c
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.3/tilt.0.34.3.linux.arm64.tar.gz
+    linux.arm64: sha256:767f0aefa4f93b6cd7eebc30d45e101938170d76efcdcf24442e9e19f246125d
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.3/tilt.0.34.3.linux.x86_64.tar.gz
+    linux.x86_64: sha256:38a06921f102a3ef2a6aaa913f5153cb399f07ddd06a8866e6e52d4553768656
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.3/tilt.0.34.3.windows.x86_64.zip
+    windows.x86_64: sha256:2062478ff157db95d6c7b3fdc3fc5cc39996560d5d64d15120e54844aed11e78
+  # https://github.com/tilt-dev/tilt/releases/download/v0.34.4/checksums.txt
+  '0.34.4':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.4/tilt.0.34.4.mac.arm64.tar.gz
+    mac.arm64: sha256:ea4efb12f562b436b9d4f5ff532de9f5ca3c9cc224d8a4d847282a6df66392e2
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.4/tilt.0.34.4.mac.x86_64.tar.gz
+    mac.x86_64: sha256:1625e42f64b87b9d35ed093bbbc799c904822823f6a2cd4326f46c8e45c83e73
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.4/tilt.0.34.4.linux.arm.tar.gz
+    linux.arm: sha256:4dce559fa6062e72ead39f9589c0c7fa1d3d8c1bbe4f02c75246397bda6eefe6
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.4/tilt.0.34.4.linux.arm64.tar.gz
+    linux.arm64: sha256:bdb7ac15fd7333f6467e2fc1e02d25328e2ae2f0fe67d4660a16050d8d553669
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.4/tilt.0.34.4.linux.x86_64.tar.gz
+    linux.x86_64: sha256:d2ec5509ff1aefa767e692e33c57a244a19818edb52a6e32abd27e10dac50c21
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.4/tilt.0.34.4.windows.x86_64.zip
+    windows.x86_64: sha256:38eaa80519c6eab0fc98817f5a99307222890dcd8d0cda872c87d7d83f9d34bd
+  # https://github.com/tilt-dev/tilt/releases/download/v0.34.5/checksums.txt
+  '0.34.5':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.5/tilt.0.34.5.mac.arm64.tar.gz
+    mac.arm64: sha256:779414dbb00efcb67e864c76da7226d6c51839902cfba3579737422497dd680e
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.5/tilt.0.34.5.mac.x86_64.tar.gz
+    mac.x86_64: sha256:e8bad9d3abf607453fb75bed4ed495f6629192290063660f606d0976f2a37331
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.5/tilt.0.34.5.linux.arm.tar.gz
+    linux.arm: sha256:7193b18df6b2d288c16b634a16398d2a9328cc26821076797a08917d09d03d72
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.5/tilt.0.34.5.linux.arm64.tar.gz
+    linux.arm64: sha256:69646e9336e1c79b4e5c69e56194eeb60ce5cc376b184a3304f46118581b8f0a
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.5/tilt.0.34.5.linux.x86_64.tar.gz
+    linux.x86_64: sha256:8991f01b8247682dacdc1fc580fa96ec004f28bfc7ca18a01931b5b47ea246ff
+    # https://github.com/tilt-dev/tilt/releases/download/v0.34.5/tilt.0.34.5.windows.x86_64.zip
+    windows.x86_64: sha256:20f8227fb09f2364cc45e5b2d003c486bee50e6e2d497dba618e5451dec09dcf
+  # https://github.com/tilt-dev/tilt/releases/download/v0.35.0/checksums.txt
+  '0.35.0':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.0/tilt.0.35.0.mac.arm64.tar.gz
+    mac.arm64: sha256:8e1737f2ae71fd5c67750d8ea3fe41b09dcc1e11d929b305fa03b1366695009e
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.0/tilt.0.35.0.mac.x86_64.tar.gz
+    mac.x86_64: sha256:e75828568fa9413b2c0d4b867013d93cc65d1f148bff759630e22853d3482005
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.0/tilt.0.35.0.linux.arm.tar.gz
+    linux.arm: sha256:34cd24bf6e66447a91aa3fb5acfd898dfd546e7e9b49622a59333977ab45d40e
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.0/tilt.0.35.0.linux.arm64.tar.gz
+    linux.arm64: sha256:56301e1d9a381916f5cf2f65333f4cce0ef1148639464878e9b2536d51acc4b4
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.0/tilt.0.35.0.linux.x86_64.tar.gz
+    linux.x86_64: sha256:801d79890dfa884f732c310fb2af8b7a959e4ec1352cd5ee7d91d0972305cf2b
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.0/tilt.0.35.0.windows.x86_64.zip
+    windows.x86_64: sha256:9ea0680471b291096cfe2d554b4fca903f3d3d50d0c1329a6889f2370471c212
+  # https://github.com/tilt-dev/tilt/releases/download/v0.35.1/checksums.txt
+  '0.35.1':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.1/tilt.0.35.1.mac.arm64.tar.gz
+    mac.arm64: sha256:ea82b8dbb89b6dc1f7f29d6aea469cd2a6d42c5e516898ea222f3f728dd65ab0
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.1/tilt.0.35.1.mac.x86_64.tar.gz
+    mac.x86_64: sha256:5c3ccf0fcb4bfe1674f6e3ab0a51fae0599b5023e802bf11780ef28b1ae66ec4
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.1/tilt.0.35.1.linux.arm.tar.gz
+    linux.arm: sha256:daf771635b23b425b88ace2c87edae8b5f5e50964cbcdd00437b864a0152d343
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.1/tilt.0.35.1.linux.arm64.tar.gz
+    linux.arm64: sha256:30a2f921ec47d9022a2efc77e0b6676b1b3e17d3b230b91b7f0fc71207992002
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.1/tilt.0.35.1.linux.x86_64.tar.gz
+    linux.x86_64: sha256:065fd7ced548e30e2959f4b46273e987b9a46c5b78cf94da6946b84e7e3b3396
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.1/tilt.0.35.1.windows.x86_64.zip
+    windows.x86_64: sha256:d1cefb351b447f74310c78c92fa08da7461efb49b9a375a0214118e9ce7f2874
+  # https://github.com/tilt-dev/tilt/releases/download/v0.35.2/checksums.txt
+  '0.35.2':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.2/tilt.0.35.2.mac.arm64.tar.gz
+    mac.arm64: sha256:4fd69a322e72ea56fb0fa97f53d3c49c4a9efae92b686d6f50260424e53957bd
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.2/tilt.0.35.2.mac.x86_64.tar.gz
+    mac.x86_64: sha256:96feb4c1073e83aba50a68d9cc9b1e542fa72a74530465a505d5b34a4c3572b6
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.2/tilt.0.35.2.linux.arm.tar.gz
+    linux.arm: sha256:e5109adb99efbee658cac3a1c8f5ccb65a273caaed20febecf36b42e5a3d5de4
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.2/tilt.0.35.2.linux.arm64.tar.gz
+    linux.arm64: sha256:c638547897c618fab6130f3585c1bde475c36724680aa4d0737604fafa116fdd
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.2/tilt.0.35.2.linux.x86_64.tar.gz
+    linux.x86_64: sha256:29bdd69f9ea0ffd997521008f7a2c1f2bd7c549d02012647fd9671bd69c468b9
+    # https://github.com/tilt-dev/tilt/releases/download/v0.35.2/tilt.0.35.2.windows.x86_64.zip
+    windows.x86_64: sha256:70fbcbd91b0ebc27da246e5ff763d5e3b19b0de9642408b9e35f708fc40f75ed
+  # https://github.com/tilt-dev/tilt/releases/download/v0.36.0/checksums.txt
+  '0.36.0':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.0/tilt.0.36.0.mac.arm64.tar.gz
+    mac.arm64: sha256:2e7c99c07d9a06ba8b76bc758c8808f263e12356ea88bba7438f61832e9963df
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.0/tilt.0.36.0.mac.x86_64.tar.gz
+    mac.x86_64: sha256:07639c3ec1a22301ce2b4b96f9786074a53ae56714c2fb1940611d60a04d7bc9
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.0/tilt.0.36.0.linux.arm.tar.gz
+    linux.arm: sha256:13b2792388651f4f44742554b7cc67f78e0693c2e63814777c1584e0223d89bd
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.0/tilt.0.36.0.linux.arm64.tar.gz
+    linux.arm64: sha256:1fb79ec7609c9d430c29c66d9d1c12c2a58aaf2314bf42d7372105f8ab2eb4ce
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.0/tilt.0.36.0.linux.x86_64.tar.gz
+    linux.x86_64: sha256:9ce610083efc76ffa518ec9b001ddb1711b652adce3333f57ffff6be50ad9719
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.0/tilt.0.36.0.windows.x86_64.zip
+    windows.x86_64: sha256:d16d482119886c19d65c3f61f3588198f85696d30c08efdf19c4e17624b941ea
+  # https://github.com/tilt-dev/tilt/releases/download/v0.36.1/checksums.txt
+  '0.36.1':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.1/tilt.0.36.1.mac.arm64.tar.gz
+    mac.arm64: sha256:c5267aed8d78d7eb14bdcb884a0946f1b2227563ea5a85c6adf242e4e5f83d1c
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.1/tilt.0.36.1.mac.x86_64.tar.gz
+    mac.x86_64: sha256:ff3913665f7a7bf98407087d0da5c219430b719c8fbff16f6a711b395a1674e6
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.1/tilt.0.36.1.linux.arm.tar.gz
+    linux.arm: sha256:74f052cf98da60a28b0a75652607f5afd037de29f54beb59f788fcc7e32597cd
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.1/tilt.0.36.1.linux.arm64.tar.gz
+    linux.arm64: sha256:e1b4a578592b3112299f4f0b95686aa82f2630e7b341a7f8381aa97de3082c08
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.1/tilt.0.36.1.linux.x86_64.tar.gz
+    linux.x86_64: sha256:8dcc6751d14ce65e7b44207c14b84ad365e849c9543bdbec36421187bf0518bd
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.1/tilt.0.36.1.windows.x86_64.zip
+    windows.x86_64: sha256:30c265fb54f5421e293c3e63152c282ebf56045eabb74021aa46c3231e2058f7
+  # https://github.com/tilt-dev/tilt/releases/download/v0.36.3/checksums.txt
+  '0.36.3':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.3/tilt.0.36.3.mac.arm64.tar.gz
+    mac.arm64: sha256:bc27a7d530bfc95cb57c9a8a39b814825a54a8a116e02eea60334f6dcf72438b
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.3/tilt.0.36.3.mac.x86_64.tar.gz
+    mac.x86_64: sha256:1141861b403feb8e212cdb2f716b3787031f3d2a476f5cba91e9616a6dc3858c
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.3/tilt.0.36.3.linux.arm.tar.gz
+    linux.arm: sha256:7f1189c66091757db9d6a4cdfdc778abf03b76b802753d5e785cc111602590d5
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.3/tilt.0.36.3.linux.arm64.tar.gz
+    linux.arm64: sha256:eda52f5114ddaaf33996c39eefb980813d58bb7843c58808b206d29ba5c35df3
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.3/tilt.0.36.3.linux.x86_64.tar.gz
+    linux.x86_64: sha256:23a71a6625fe1a801bf5f5a49d985aaf6da79606dcd5e6eaee5defbef90c8fef
+    # https://github.com/tilt-dev/tilt/releases/download/v0.36.3/tilt.0.36.3.windows.x86_64.zip
+    windows.x86_64: sha256:8fbd82401cab7a1d748d21ddff001105068eac210be982eabbd13d8c1e9a841a
+  # https://github.com/tilt-dev/tilt/releases/download/v0.37.0/checksums.txt
+  '0.37.0':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.0/tilt.0.37.0.mac.arm64.tar.gz
+    mac.arm64: sha256:5af70d3ab374adeaffe3fb8b0d7f1695a880dc2a02a4c2bccf20223b153929e8
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.0/tilt.0.37.0.mac.x86_64.tar.gz
+    mac.x86_64: sha256:01c5e53921345ed4feb3ba6bc9585f8f5563e40bea27dae0384620d5bbc2ebea
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.0/tilt.0.37.0.linux.arm.tar.gz
+    linux.arm: sha256:c56dfb91dacb1a62a6c61648014784418e420f564c7ca59d6d5682e15ba85a5a
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.0/tilt.0.37.0.linux.arm64.tar.gz
+    linux.arm64: sha256:84457137539d8e4be6e90e9afecf8ef692ad3f8c19e9bf3355f3fbf4f8dce55f
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.0/tilt.0.37.0.linux.x86_64.tar.gz
+    linux.x86_64: sha256:c2c7d3649233f01bc5d230b66b8ccd332401f348dc22b863fcf7244da6970ff1
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.0/tilt.0.37.0.windows.x86_64.zip
+    windows.x86_64: sha256:4df1a3519e15dbe3514752da0bb7a1f4f0a7c0189347f8a5df9eb251222d179a
+  # https://github.com/tilt-dev/tilt/releases/download/v0.37.1/checksums.txt
+  '0.37.1':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.1/tilt.0.37.1.mac.arm64.tar.gz
+    mac.arm64: sha256:554e1084ade12657fcb15c776dfcaef58651cef50764670837a2041f658e6516
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.1/tilt.0.37.1.mac.x86_64.tar.gz
+    mac.x86_64: sha256:4ef2daa6c182da5597200b7b67750c82767de40d3ebc0c629f972fa2f9fa46f8
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.1/tilt.0.37.1.linux.arm.tar.gz
+    linux.arm: sha256:0cb7450369277bf8349e6539b6095bf64eee504ca68729d7dc143c8b4c41f92a
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.1/tilt.0.37.1.linux.arm64.tar.gz
+    linux.arm64: sha256:70c6eaedd1df8d976fe10c8072b0535fc3b438f9bcfbde17d994933ea566d2d4
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.1/tilt.0.37.1.linux.x86_64.tar.gz
+    linux.x86_64: sha256:38e8e353380f57c03124c2a1ba0728481c728027ac664c1b27a6bdb57f23bf07
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.1/tilt.0.37.1.windows.x86_64.zip
+    windows.x86_64: sha256:29801d8b969a3797f8135e840c27a6e7351e3febcea00849ecbe303d4f2ac405
+  # https://github.com/tilt-dev/tilt/releases/download/v0.37.2/checksums.txt
+  '0.37.2':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.2/tilt.0.37.2.mac.arm64.tar.gz
+    mac.arm64: sha256:be427c54c1e67ef566f249f3be36c5375fc83b94480f292b724337d2bf5e86d0
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.2/tilt.0.37.2.mac.x86_64.tar.gz
+    mac.x86_64: sha256:51302a568f150d47b5964fdff635143b8607761628886e9ee5cec669b8bd83e8
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.2/tilt.0.37.2.linux.arm.tar.gz
+    linux.arm: sha256:7b264fb7b1a0b3477eb6b249be22291a8cdd714427eba56bb7d9fbae04f7418d
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.2/tilt.0.37.2.linux.arm64.tar.gz
+    linux.arm64: sha256:91c910cefea60b3f148ac45f743328635ec0e0a9e753a42a74c74d6f696fc8bf
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.2/tilt.0.37.2.linux.x86_64.tar.gz
+    linux.x86_64: sha256:b0d41266bfa27857c2fcbcefda09da48d40294ca8ab5be88735c4f6ad90b3bfe
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.2/tilt.0.37.2.windows.x86_64.zip
+    windows.x86_64: sha256:7bba5213eb142fe1d8e2226db8ad850ec2302306d7073f8b1f15b8f9b6cfe91a
+  # https://github.com/tilt-dev/tilt/releases/download/v0.37.3/checksums.txt
+  '0.37.3':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.3/tilt.0.37.3.mac.arm64.tar.gz
+    mac.arm64: sha256:4d1f4e604aa5ca65a2df0d19c9e9b351cf9703be886f52fa5f3afd317d968ffd
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.3/tilt.0.37.3.mac.x86_64.tar.gz
+    mac.x86_64: sha256:c8e2b58fb7efdec9ae7e3fc4249b4f662dc6520eabe8efcac84b80856f20d31b
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.3/tilt.0.37.3.linux.arm.tar.gz
+    linux.arm: sha256:df1a9e6e9ff815c92d5c4b5d3a5d7e2d205c592370ad6e268879a053ce65df32
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.3/tilt.0.37.3.linux.arm64.tar.gz
+    linux.arm64: sha256:826f48198f368ef5edb684e9ae4c87ff76eca84c904f72b2376b29b93bffc019
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.3/tilt.0.37.3.linux.x86_64.tar.gz
+    linux.x86_64: sha256:e90bc6cf70882bc7579d8174a27cab2de0284612ec7339e4b32f669cd5de4e5c
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.3/tilt.0.37.3.windows.x86_64.zip
+    windows.x86_64: sha256:9e6cf1696618397a43fc4c80627d42a1ef65937a863ac1a57aa8cf78e077409e
+  # https://github.com/tilt-dev/tilt/releases/download/v0.37.4/checksums.txt
+  '0.37.4':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.4/tilt.0.37.4.mac.arm64.tar.gz
+    mac.arm64: sha256:d25cd4470480325b31effa787e46f002601205c81e41b3c7f412e2defec6c4aa
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.4/tilt.0.37.4.mac.x86_64.tar.gz
+    mac.x86_64: sha256:e4c7c39d28b4223378d53be292c21c30d6f80497e25cff8b2e5142c14f0144ee
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.4/tilt.0.37.4.linux.arm.tar.gz
+    linux.arm: sha256:05da0204188b9e0927b7ffa3514ad7b695cfea78b2a91ad58041646300483cc4
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.4/tilt.0.37.4.linux.arm64.tar.gz
+    linux.arm64: sha256:9fae756bda2b40dbac9ccce5bbb62f34f9ba727790984a25b8641988f244408c
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.4/tilt.0.37.4.linux.x86_64.tar.gz
+    linux.x86_64: sha256:81fc090117ef25478c98b9752fdc86e44eaf522c4e8421424d7ddf1fb4cfac21
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.4/tilt.0.37.4.windows.x86_64.zip
+    windows.x86_64: sha256:41d38b2ecd569e9b0ec73bc7d753fdb67bd24fcf1e434610b72d59c9a22c3041
+  # https://github.com/tilt-dev/tilt/releases/download/v0.37.5/checksums.txt
+  '0.37.5':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.5/tilt.0.37.5.mac.arm64.tar.gz
+    mac.arm64: sha256:d8c701ada9d3ee29c983651a8f344d8a4c13363e6c25a843b478aa4444ee6f30
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.5/tilt.0.37.5.mac.x86_64.tar.gz
+    mac.x86_64: sha256:5db0bd3a690db4d12ddf22afbe14df5a56f0d6351731694c2e1e59158b3eb00c
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.5/tilt.0.37.5.linux.arm.tar.gz
+    linux.arm: sha256:dda5992e19c1d5ee782fe47c3bbe56b8e612252068738af4ccce509d46bdcfc1
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.5/tilt.0.37.5.linux.arm64.tar.gz
+    linux.arm64: sha256:1f9c62dcce0608aeb0c63533b14e260fc2e8c5797f81589b0914c398ba53d5b0
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.5/tilt.0.37.5.linux.x86_64.tar.gz
+    linux.x86_64: sha256:9efb56969c48ddea4adfb56a604b9ca5ed254924ddf140fc3e068a305cacf558
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.5/tilt.0.37.5.windows.x86_64.zip
+    windows.x86_64: sha256:2b7536b38f09d4eee1851352fef4c6e25c15d49b10d1349bca428748615eed54
+  # https://github.com/tilt-dev/tilt/releases/download/v0.37.6/checksums.txt
+  '0.37.6':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.6/tilt.0.37.6.mac.arm64.tar.gz
+    mac.arm64: sha256:eb08d07ff97aae2dd2721f747a30192354fc9f0e69a3d582e17211b878f3ab6d
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.6/tilt.0.37.6.mac.x86_64.tar.gz
+    mac.x86_64: sha256:1ece69812bacb644252d67d997904b48ce793d75f0f2ef26ca98c23ddc96a089
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.6/tilt.0.37.6.linux.arm.tar.gz
+    linux.arm: sha256:dfbc1dfc3deaf44a4b53349c6a2022f8c73038cf9ad9da4e40ab17ff520bf2f5
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.6/tilt.0.37.6.linux.arm64.tar.gz
+    linux.arm64: sha256:9ceee4fb4fbf9bc8085a77b9d42046a734671112c1399982d40b8852c354cac5
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.6/tilt.0.37.6.linux.x86_64.tar.gz
+    linux.x86_64: sha256:e9672b8a18d43501f35dcfe98465969a7db0e436b36cf0c50c7e6f8d40de5fe6
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.6/tilt.0.37.6.windows.x86_64.zip
+    windows.x86_64: sha256:a13f5d1c56a4d6aba979511b292fa9fc47abf8da9eee202c105cdbfe9d43866b
+  # https://github.com/tilt-dev/tilt/releases/download/v0.37.7/checksums.txt
+  '0.37.7':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.7/tilt.0.37.7.mac.arm64.tar.gz
+    mac.arm64: sha256:7f54afff29cae67e2751c13df00a66d56f6fbc4463573089059ba673cf128687
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.7/tilt.0.37.7.mac.x86_64.tar.gz
+    mac.x86_64: sha256:2022e675f9a32cdc651e8096a12caa38720be2d692d7347798607873a107fd61
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.7/tilt.0.37.7.linux.arm.tar.gz
+    linux.arm: sha256:f574d1bf423bd3449ddf50cf94edca074c69b488441d4c11c0fb773686aeafc0
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.7/tilt.0.37.7.linux.arm64.tar.gz
+    linux.arm64: sha256:9f381347fa18ffca3f1d3dcdd3f6745281a6647e6107199832ceaa62a461964a
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.7/tilt.0.37.7.linux.x86_64.tar.gz
+    linux.x86_64: sha256:b695193fab68def8310cb971fa60bbe47ba0a782e24f54ebad287c13316a61b0
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.7/tilt.0.37.7.windows.x86_64.zip
+    windows.x86_64: sha256:8ca1a39cc8005c778aa237e42e21fd3c0be6c6e97e8e808257c82858b7e69ad7
+  # https://github.com/tilt-dev/tilt/releases/download/v0.37.8/checksums.txt
+  '0.37.8':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.mac.arm64.tar.gz
+    mac.arm64: sha256:2d396b13c479f74deb19cb2161a3f0858f6e03f26f15f8d3b3be982d09ff4484
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.mac.x86_64.tar.gz
+    mac.x86_64: sha256:0d03359e43f7faea07a6ed0e7423bb56176d1959462fa155329e9acabf90e6fa
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.linux.arm.tar.gz
+    linux.arm: sha256:811cdf70db89a70eb0dfded1c26326539d55b3226c226efe3f5b7756fb9640e5
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.linux.arm64.tar.gz
+    linux.arm64: sha256:7a21281e830930be158202b7f8405ba62445613788b4d9708512ffe51f5cce90
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.linux.x86_64.tar.gz
+    linux.x86_64: sha256:e39513f958705d30524d55f68b1d46fbef2b46a0da568efd00e6383dee6be44f
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.8/tilt.0.37.8.windows.x86_64.zip
+    windows.x86_64: sha256:b8abb4b50e98d45300bd953a717a684f3555b158ee1238c9c938d72d2bea8cbe
+  # https://github.com/tilt-dev/tilt/releases/download/v0.37.9/checksums.txt
+  '0.37.9':
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.mac.arm64.tar.gz
+    mac.arm64: sha256:b3a3ad44f6c2d92abb49191a2e0dfa16dd1d84a367c97d83074e46af347a0426
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.mac.x86_64.tar.gz
+    mac.x86_64: sha256:e8d6a3bddf0118fa1d46e1090608762d07b33cb0dab8578b17bf001979172ced
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.linux.arm.tar.gz
+    linux.arm: sha256:7623c97ba53384c483bbf89b2f7a5d0e2d1b0ec40be162eaacf457415b4da437
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.linux.arm64.tar.gz
+    linux.arm64: sha256:fb180544da945f346757eb64e12f23f5105a6b0ed67846845057861c99cb8d23
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.linux.x86_64.tar.gz
+    linux.x86_64: sha256:e70bb856b8e1cddb249b1e4231c1b1edca1f78167415effbdc9a1e893b6b9a19
+    # https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.windows.x86_64.zip
+    windows.x86_64: sha256:ca0f6531ad5930da8a12214de22b83e1757d412ed78c86950c0e8ee9d946cca9
